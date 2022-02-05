@@ -1,5 +1,6 @@
 Player
 * Player
+* GrabNows -Items from Grabables (see Categories) that are in the player's immediate vicinity
 
 NPC Groups
 * Rats
